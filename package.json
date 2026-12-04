@@ -1,0 +1,12 @@
+{
+  "name": "codex-test-vercel-ci-public",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"console.log('CODEX_CI_OWNER_BASELINE_20261204')\""
+  },
+  "devDependencies": {
+    "turbo": "2.11.7"
+  },
+  "packageManager": "npm@11.21.3"
+}
